@@ -1,0 +1,6 @@
+extends: base.yaml
+model:
+  name: transunet
+  in_channels: 3
+  out_channels: 1
+  pretrained: weights/imagenet21k/R50+ViT-B_16.npz

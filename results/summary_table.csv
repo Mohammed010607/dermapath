@@ -1,0 +1,2 @@
+model,dsc,iou,pixel_accuracy,sensitivity,specificity
+unet,0.0000,0.0000,0.8731,0.0000,1.0000
